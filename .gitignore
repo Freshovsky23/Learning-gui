@@ -1,0 +1,48 @@
+# Build directories (CMake / Qt / Android)
+build/
+build-*/
+cmake-build-*/
+out/
+android-build/
+dist/
+CMakeUserPresets.json
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.obj
+*.o
+*.apk
+*.aab
+*.dex
+
+# Code coverage files (gcov / lcov)
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Qt Creator / IDEs / Editors
+CMakeLists.txt.user*
+*.autosave
+.qtcreator/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini

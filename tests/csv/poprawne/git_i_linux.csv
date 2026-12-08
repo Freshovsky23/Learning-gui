@@ -1,0 +1,5 @@
+Które polecenie w Git zapisuje zmiany w lokalnym repozytorium?;;git commit;git push;git pull;git clone;0;git commit tworzy nowy commit w lokalnej historii repozytorium.
+Które z poniższych poleceń Linuxa służą do wyświetlania zawartości pliku?;;cat;less;mkdir;head;0,1,3;cat, less i head wyświetlają tekst z pliku, natomiast mkdir tworzy nowy katalog.
+Co robi plik .gitignore w projekcie?;;Usuwa stare commity;Wskazuje pliki i katalogi pomijane przez Git;Szyfruje hasła;Kompiluje projekt;1;.gitignore zapobiega dodawaniu plików tymczasowych i katalogów build do repozytorium.
+Która komenda tworzy nową gałąź w Git i od razu na nią przełącza?;;git checkout -b nazwa;git branch -d nazwa;git merge nazwa;git status;0;git checkout -b (lub nowsze git switch -c) tworzy gałąź i przełącza na nią obszar roboczy.
+Jakie uprawnienia oznacza zapis chmod 755?;;rwxr-xr-x;rw-r--r--;rwxrwxrwx;r--r--r--;0;7 (rwx) dla właściciela oraz 5 (r-x) dla grupy i pozostałych użytkowników.

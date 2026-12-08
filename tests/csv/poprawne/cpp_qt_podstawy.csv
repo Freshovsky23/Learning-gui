@@ -1,0 +1,4 @@
+Który mechanizm w Qt odpowiada za komunikację między kontrolkami a logiką?;;Sygnały i sloty;Wskaźniki funkcyjne C;Pętla while;Dyrektywy preprocesora;0;Qt wykorzystuje system sygnałów i slotów (QObject::connect) do luźnego powiązania obiektów.
+Które z poniższych klas należą do menedżerów układu (layoutów) w Qt Widgets?;;QVBoxLayout;QNetworkRequest;QHBoxLayout;QGridLayout;0,2,3;QVBoxLayout, QHBoxLayout i QGridLayout odpowiadają za responsywne rozmieszczanie widżetów.
+Dlaczego w aplikacji Android użyto dialog->open() zamiast dialog->exec()?;;Aby uniknąć blokowania pętli zdarzeń i deadlocka EGL;Ponieważ exec() nie istnieje w Qt 6;Aby przyspieszyć kompilację CMake;Ponieważ open() szyfruje dane;0;Zagnieżdżona pętla zdarzeń w exec() na Androidzie może powodować zawieszenie powierzchni OpenGL/EGL.
+Który kontener z biblioteki Qt służy do przechowywania listy napisów?;;QStringList;QJsonDocument;QTimer;QPixmap;0;QStringList to wyspecjalizowana lista obiektów QString.

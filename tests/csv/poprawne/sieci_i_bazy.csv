@@ -1,0 +1,4 @@
+Która metoda HTTP służy do utworzenia nowego zasobu w REST API?;;GET;POST;DELETE;HEAD;1;Metoda POST służy do przesyłania nowych danych na serwer (np. dodanie nowego testu).
+Które z poniższych operacji wchodzą w skład akronimu CRUD?;;Create;Read;Update;Compile;0,1,2;CRUD oznacza Create (tworzenie), Read (odczyt), Update (edycja) oraz Delete (usuwanie).
+Co oznacza kod odpowiedzi HTTP 201?;;Błąd serwera;Brak autoryzacji;Utworzono zasób (Created);Nie znaleziono strony;2;Kod 201 Created potwierdza pomyślne zapisanie nowego rekordu w bazie.
+Który format plików wykorzystuje QuizApp do lokalnego cache offline?;;XML;YAML;JSON;INI;2;Aplikacja zapisuje kopię testów w pliku tests_cache.json w katalogu AppDataLocation.

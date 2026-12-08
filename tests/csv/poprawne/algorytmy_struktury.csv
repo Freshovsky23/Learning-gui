@@ -1,0 +1,3 @@
+Jaka jest złożoność czasowa wyszukiwania binarnego w posortowanej tablicy?;;O(1);O(log n);O(n);O(n^2);1;W każdym kroku wyszukiwanie binarne odrzuca połowę przeszukiwanego zakresu.
+Które struktury danych działają w oparciu o zasadę LIFO lub FIFO?;;Stos (LIFO);Kolejka (FIFO);Tablica mieszająca;Graf nieskierowany;0,1;Stos zdejmuje ostatni dodany element (LIFO), a kolejka pierwszy dodany (FIFO).
+Który algorytm sortowania wykorzystuje metodę dziel i zwyciężaj?;;Sortowanie bąbelkowe;Sortowanie przez wstawianie;Sortowanie szybkie (QuickSort);Sortowanie przez wybieranie;2;QuickSort dzieli tablicę względem elementu osiowego i rekurencyjnie sortuje podtablice.

@@ -1,0 +1,2 @@
+Poprawne pytanie testowe;;Tak;Nie;0;Pierwsza linia jest poprawna.
+Pytanie z błędnym indeksem odpowiedzi;;Opcja A;Opcja B;5;Indeks 5 wykracza poza zakres dostępnych odpowiedzi (0-1).

@@ -1,0 +1,4 @@
+Która magistrala komunikacyjna wykorzystuje linie SDA i SCL?;;SPI;UART;I2C;CAN;2;I2C to dwuprzewodowa magistrala szeregowa z linią danych SDA i linią zegarową SCL.
+Które z poniższych układów obsługują komunikację Wi-Fi bez dodatkowych modułów?;;ESP32;Arduino Uno;ESP8266;ATmega328P;0,2;Układy z rodziny ESP32 oraz ESP8266 mają wbudowany moduł radiowy Wi-Fi.
+Do czego służy sygnał PWM w systemach wbudowanych?;;Do regulacji średniej mocy lub prędkości silnika;Do zwiększania napięcia zasilania;Do kompilacji kodu C++;Do formatowania karty SD;0;Modulacja szerokości impulsu (PWM) pozwala sterować m.in. jasnością LED, grzałkami i silnikami.
+Jaki jest wzór na prawo Ohma?;;U = I * R;P = U / I;R = U * I;I = R / U;0;Napięcie U jest równe iloczynowi natężenia prądu I oraz rezystancji R.
